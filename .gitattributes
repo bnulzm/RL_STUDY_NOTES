@@ -1,0 +1,12 @@
+# Markdown、文本类统一用 LF
+*.md text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# 二进制文件不处理
+*.png binary
+*.jpg binary
+*.pdf binary
